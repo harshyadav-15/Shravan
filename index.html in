@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GharBaithe - Accessible Grocery Shopping</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #111111;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #ff5200; /* Swiggy orange inspired */
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        h1 { font-size: 36px; margin: 0; }
+        p { font-size: 20px; }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .btn {
+            background-color: #ffffff;
+            border: 4px solid #111111;
+            border-radius: 15px;
+            padding: 40px 20px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+        .btn:active { background-color: #e0e0e0; }
+        .footer-action {
+            margin-top: 40px;
+            text-align: center;
+        }
+        .voice-btn {
+            background-color: #0084ff;
+            color: white;
+            border: none;
+            padding: 25px 50px;
+            font-size: 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GharBaithe App</h1>
+        <p>Tap a button below to start shopping</p>
+    </header>
+
+    <div class="grid">
+        <button class="btn" onclick="alert('Veggies Selected')">🥦 Fruits & Vegetables</button>
+        <button class="btn" onclick="alert('Dairy Selected')">🥛 Milk & Dairy</button>
+        <button class="btn" onclick="alert('Household Selected')">🧼 Household Goods</button>
+        <button class="btn" onclick="alert('Cart Opened')">🛒 View My Basket</button>
+    </div>
+
+    <div class="footer-action">
+        <button class="voice-btn">🎙️ Press & Speak Your Order</button>
+    </div>
+
+</body>
+</html>
